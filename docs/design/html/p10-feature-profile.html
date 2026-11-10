@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KEY-5 Sign in with GitHub — Strata prototype</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@500;600&family=IBM+Plex+Mono&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="features" data-role="QA">
+<script src="app.js"></script>
+<div class="app">
+  <header id="topbar"></header>
+  <div id="notice"></div>
+  <div class="shell">
+    <nav id="sidebar"></nav>
+    <main class="content">
+      <div class="page-head">
+        <div class="stack">
+          <nav class="breadcrumb" aria-label="Breadcrumb">KEY › Features › KEY-5</nav>
+          <div class="row" style="align-items:baseline;gap:12px">
+            <span class="mono t2">KEY-5</span>
+            <h1 class="display">Sign in with GitHub</h1>
+          </div>
+          <div class="row" style="gap:12px">
+            <span class="pill"><span class="t3">State:</span>review</span>
+            <span class="caption t3">Gate</span><span class="chip" data-status="needs-review">Needs review</span>
+            <span class="caption t2">AC coverage 2 of 3</span>
+          </div>
+        </div>
+        <div class="actions" data-edit>
+          <button class="btn btn--secondary" type="button">Request changes</button>
+          <button class="btn btn--primary" type="button">Approve gate</button>
+        </div>
+      </div>
+
+      <nav class="tabs" aria-label="Feature profile sections">
+        <a href="#" aria-current="page">Summary</a>
+        <a href="#ac">Acceptance criteria · 3</a>
+        <a href="#">Work · 4</a>
+        <a href="#pr">PR / CI · 2</a>
+        <a href="#tests">Tests</a>
+        <a href="#decisions">Decisions · 1</a>
+        <a href="#">Timeline</a>
+      </nav>
+
+      <div class="cols">
+        <div class="col">
+          <section class="card" id="ac" aria-labelledby="h-ac">
+            <div class="card__head">
+              <h2 class="h3" id="h-ac">Acceptance criteria</h2>
+              <span class="caption t2">2 of 3 verified · 67%</span>
+            </div>
+            <div class="progress progress--thin" role="progressbar" aria-valuenow="67" aria-valuemin="0" aria-valuemax="100" aria-label="Verified acceptance criteria"><span style="width:67%"></span></div>
+            <ul class="list">
+              <li class="row--top"><span class="mono-sm t2" style="width:44px">AC-1</span>
+                <span class="grow stack" style="gap:4px"><span class="ui-medium">Successful sign-in creates a session</span><a class="mono-sm" href="#">LoginTest.success · snapshot #41</a></span>
+                <span class="chip" data-status="verified">Verified</span></li>
+              <li class="row--top"><span class="mono-sm t2" style="width:44px">AC-2</span>
+                <span class="grow stack" style="gap:4px"><span class="ui-medium">Locked accounts are rejected</span><a class="mono-sm" href="#">LoginTest.lockedAccount · snapshot #41</a></span>
+                <span class="chip" data-status="verified">Verified</span></li>
+              <li class="row--top"><span class="mono-sm t2" style="width:44px">AC-3</span>
+                <span class="grow stack" style="gap:4px"><span class="ui-medium">Session expires after 8 hours</span><span class="mono-sm t3">SessionTest.expiry · AC text changed Nov 12</span></span>
+                <span class="chip" data-status="needs-confirmation">Needs confirmation</span></li>
+            </ul>
+          </section>
+
+          <section class="card" aria-labelledby="h-gate">
+            <div class="card__head" style="align-items:flex-start">
+              <div class="stack" style="gap:4px">
+                <h2 class="h3" id="h-gate">Gate · review → done</h2>
+                <span class="caption t3">Rules v3 · evaluated on snapshot #41 · Nov 13, 10:42</span>
+              </div>
+              <span class="chip" data-status="immutable">Immutable</span>
+            </div>
+            <p class="ui show-mobile">3 of 4 conditions passed. Waiting for QA approval on desktop.</p>
+            <div class="table-wrap hide-mobile">
+              <table class="table">
+                <caption class="sr-only">Gate conditions with measured value, threshold and result</caption>
+                <thead><tr><th scope="col">Condition</th><th scope="col">Measured</th><th scope="col">Threshold</th><th scope="col">Result</th></tr></thead>
+                <tbody>
+                  <tr><td class="mono-sm">tests.failed</td><td class="mono-sm">0</td><td class="mono-sm t2">== 0</td><td><span class="chip" data-status="verified">Verified</span></td></tr>
+                  <tr><td class="mono-sm">tests.passed_ratio</td><td class="mono-sm">0.97</td><td class="mono-sm t2">≥ 0.95</td><td><span class="chip" data-status="verified">Verified</span></td></tr>
+                  <tr><td class="mono-sm">bugs.open(severity ≤ S2)</td><td class="mono-sm">0</td><td class="mono-sm t2">== 0</td><td><span class="chip" data-status="verified">Verified</span></td></tr>
+                  <tr><td class="mono-sm">approved_by has role QA</td><td class="mono-sm">—</td><td class="mono-sm t2">QA approval</td><td><span class="chip" data-status="needs-review">Needs review</span></td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="caption t2">Requested by the Dev on this item. The requester cannot approve their own gate (BR08). A passing gate is a proposal; QA confirms.</p>
+          </section>
+        </div>
+
+        <div class="col">
+          <section class="card" id="pr" aria-labelledby="h-pr">
+            <h2 class="h3" id="h-pr">PR and CI</h2>
+            <div class="row row--top" style="flex-wrap:nowrap;gap:12px">
+              <i data-icon="stone" class="t2"></i>
+              <span class="stack" style="gap:2px;flex:1"><span class="mono-sm t2">PR #212</span><span class="ui-medium">KEY-5 login with GitHub</span><span class="caption t3">Open · CI passed · 2 commits</span></span>
+              <span class="chip" data-status="verified">Verified</span>
+            </div>
+            <div class="row row--top" style="flex-wrap:nowrap;gap:12px">
+              <i data-icon="stone" class="t2"></i>
+              <span class="stack" style="gap:2px;flex:1"><span class="mono-sm t2">PR #215</span><span class="ui-medium">KEY-5 reject locked accounts</span><span class="caption t3">Merged · CI passed</span></span>
+              <span class="chip" data-status="verified">Verified</span>
+            </div>
+            <p class="caption t3">Metadata only. Strata does not store or show source code or diffs (BR10).</p>
+          </section>
+
+          <section class="card" id="tests" aria-labelledby="h-tests">
+            <h2 class="h3" id="h-tests">Latest tests</h2>
+            <span class="row"><i data-icon="crystal" class="t2"></i><span class="mono-sm">Snapshot #41 · a1f9c2e</span></span>
+            <div class="stat-row">
+              <span class="stat"><span class="h2 t-mineral">118</span><span class="caption t3">pass</span></span>
+              <span class="stat"><span class="h2 t2">0</span><span class="caption t3">fail</span></span>
+              <span class="stat"><span class="h2 t2">3</span><span class="caption t3">skip</span></span>
+            </div>
+            <span><span class="chip" data-status="immutable">Immutable</span></span>
+          </section>
+
+          <section class="card card--sand" id="decisions" aria-labelledby="h-dec">
+            <h2 class="h3" id="h-dec">Decisions</h2>
+            <span><span class="chip" data-status="decision">Decision</span></span>
+            <blockquote class="body" style="margin:0">“Only OIDC sign-in (GitHub, Google) in the MVP. No passwords stored.”</blockquote>
+            <span class="caption t3">BA · Nov 12 · comment #34</span>
+          </section>
+        </div>
+      </div>
+    </main>
+  </div>
+  <nav id="tabbar"></nav>
+</div>
+</body>
+</html>

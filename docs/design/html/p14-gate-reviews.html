@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gate reviews — Strata prototype</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@500;600&family=IBM+Plex+Mono&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="styles.css">
+<style>
+  .gate { display: grid; grid-template-columns: minmax(0, 1fr) 320px auto; gap: var(--space-6); align-items: center; }
+  @media (max-width: 1023px) { .gate { grid-template-columns: 1fr; gap: var(--space-3); } }
+</style>
+</head>
+<body data-page="quality" data-role="QA">
+<script src="app.js"></script>
+<div class="app">
+  <header id="topbar"></header>
+  <div id="notice"></div>
+  <div class="shell">
+    <nav id="sidebar"></nav>
+    <main class="content">
+      <div class="page-head">
+        <div class="stack">
+          <h1 class="display">Gate reviews</h1>
+          <p class="ui t2">3 waiting for QA · oldest first · you cannot approve a gate you requested</p>
+        </div>
+        <div class="actions" data-edit><a class="btn btn--primary" href="p10-feature-profile.html">Review KEY-5</a></div>
+      </div>
+
+      <h2 class="h3">Waiting for review</h2>
+      <article class="card gate">
+        <div class="stack">
+          <div class="row" style="gap:12px"><span class="chip" data-status="needs-review">Needs review</span><span class="mono-sm t2">KEY-5</span><h3 class="ui-strong">Sign in with GitHub</h3></div>
+          <span class="caption t3">review → done · requested by Dev · 2 h ago</span>
+        </div>
+        <div class="stack">
+          <span class="ui">3 of 4 conditions passed · waiting: QA approval</span>
+          <span class="row"><i data-icon="crystal" data-size="16" class="t2"></i><span class="mono-sm t2">rules v3 · snapshot #41</span><span class="chip" data-status="immutable">Immutable</span></span>
+        </div>
+        <a class="btn btn--secondary" href="p10-feature-profile.html">Open profile</a>
+      </article>
+      <article class="card gate">
+        <div class="stack">
+          <div class="row" style="gap:12px"><span class="chip" data-status="needs-review">Needs review</span><span class="mono-sm t2">KEY-9</span><h3 class="ui-strong">Export audit log</h3></div>
+          <span class="caption t3">review → done · requested by Dev · 5 h ago</span>
+        </div>
+        <div class="stack">
+          <span class="ui">3 of 4 conditions passed · waiting: QA approval</span>
+          <span class="row"><i data-icon="crystal" data-size="16" class="t2"></i><span class="mono-sm t2">rules v3 · snapshot #41</span><span class="chip" data-status="immutable">Immutable</span></span>
+        </div>
+        <a class="btn btn--secondary" href="#">Open profile</a>
+      </article>
+      <article class="card gate">
+        <div class="stack">
+          <div class="row" style="gap:12px"><span class="chip" data-status="needs-review">Needs review</span><span class="mono-sm t2">REL-0.3</span><h3 class="ui-strong">Release 0.3</h3></div>
+          <span class="caption t3">release gate · requested by PM · yesterday</span>
+        </div>
+        <div class="stack">
+          <span class="ui">5 of 6 conditions passed · waiting: QA approval</span>
+          <span class="row"><i data-icon="crystal" data-size="16" class="t2"></i><span class="mono-sm t2">rules v3 · snapshot #41</span><span class="chip" data-status="immutable">Immutable</span></span>
+        </div>
+        <a class="btn btn--secondary" href="#">Open profile</a>
+      </article>
+
+      <h2 class="h3">Recently decided</h2>
+      <section class="card" aria-label="Recently decided gates" style="padding-top:8px;padding-bottom:8px">
+        <ul class="list">
+          <li style="border-top:0"><span class="chip" data-status="verified">Verified</span><span class="mono-sm t2">KEY-2</span><span class="grow ui-medium">Workspace tenancy (RLS)</span><span class="caption t3">Approved by QA · Nov 10 · snapshot #38</span></li>
+          <li><span class="chip" data-status="failed">Failed</span><span class="mono-sm t2">KEY-7</span><span class="grow ui-medium">Bug severity required</span><span class="caption t3">Rejected · 1 failing test · back to in_progress · Nov 9</span></li>
+        </ul>
+      </section>
+    </main>
+  </div>
+  <nav id="tabbar"></nav>
+</div>
+</body>
+</html>

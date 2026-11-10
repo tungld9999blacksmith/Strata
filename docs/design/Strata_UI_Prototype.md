@@ -96,6 +96,23 @@ All fills, strokes, spacing and radii are bound to variables; all text uses the 
 - Loading, empty, error and no-permission states (guidelines section 6) as separate frames.
 - Item detail drawer and the gate rule editor.
 
+## 6. HTML prototype
+
+The same screens are also built as HTML in [`html/`](html/index.html). Open `docs/design/html/index.html` in a browser (no build step; fonts load from Google Fonts).
+
+| File | Contents |
+|---|---|
+| [index.html](html/index.html) | Gallery of all screens, with live 375 px previews of the mobile layout |
+| [components.html](html/components.html) | Tokens (light and dark), type scale, status chips, buttons, item card, navigation, icons |
+| [p02-home.html](html/p02-home.html) · [p10-feature-profile.html](html/p10-feature-profile.html) · [p06-board.html](html/p06-board.html) · [p12-ac-traceability.html](html/p12-ac-traceability.html) · [p14-gate-reviews.html](html/p14-gate-reviews.html) | Screens P02, P10, P06, P12, P14 |
+| [styles.css](html/styles.css) | Design tokens as CSS custom properties, light and dark, plus components and the mobile layout |
+| [app.js](html/app.js) | Icon sprite, app shell (top bar, role-based sidebar, mobile tab bar), status chip icons, theme switch |
+
+- **Responsive:** below 768 px every page switches to the read-only mobile layout (UX-Q4): the sidebar becomes a bottom tab bar, editing actions (`data-edit`) are hidden and a notice points to the desktop app.
+- **Dark mode:** follows the system setting; the "Theme" button in the top bar cycles system → light → dark and remembers the choice in the browser.
+- **Accessibility:** landmarks with one main region per page, `aria-current` on navigation, table captions, visible focus ring (`--focus`), and `prefers-reduced-motion` support.
+- **Contrast:** two token pairs fall short of the guidelines; the HTML works around them with existing tokens (see guidelines section 10, UX-Q6 and UX-Q7).
+
 ## Updating the images
 
 When the Figma screens change, export them again at 1× (PNG) with the same file names into `docs/design/prototype/`, so the README and this document keep working.

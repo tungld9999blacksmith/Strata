@@ -273,6 +273,13 @@ Rules:
 | UX-Q4 | Mobile support level | Read-only viewing; actions on desktop | Section 4 |
 | UX-Q5 | Move the SVGs in `assets/` to the new tokens | Yes, after the token table is finalized | Section 2.5; applied to the 3 SVGs in `assets/` |
 
+**Open (found while building the HTML prototype, 2026-11-04):**
+
+| ID | Finding | Interim handling | Needs |
+|---|---|---|---|
+| UX-Q6 | `border-strong` reaches only 2.5:1 (light) and 2.7:1 (dark) against `surface`, below the 3:1 that rule 2.1 #2 sets for control borders | The HTML prototype draws control borders (secondary button, search field, filter pills, Uncovered chip) with `text-3` (5.2:1 / 4.9:1) | Approve `text-3` for control borders, or approve a darker `border-strong` |
+| UX-Q7 | In dark mode `text-3` on `sand` reaches only 3.9:1 | Muted text inside sand cards uses `text-2` (5.6:1) | Confirm the rule "no `text-3` on `sand`" |
+
 ---
 
 ## Related documents

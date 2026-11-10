@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Board — Strata prototype</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@500;600&family=IBM+Plex+Mono&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="work" data-role="QA">
+<script src="app.js"></script>
+<div class="app">
+  <header id="topbar"></header>
+  <div id="notice"></div>
+  <div class="shell">
+    <nav id="sidebar"></nav>
+    <main class="content">
+      <div class="page-head">
+        <div class="stack">
+          <h1 class="display">Board</h1>
+          <p class="ui t2">Sprint 14 · Nov 3 – Nov 14 · 10 items<span class="hide-mobile"> · drag a card to change its state</span></p>
+        </div>
+        <div class="actions" data-edit><button class="btn btn--primary" type="button"><i data-icon="plus" data-size="16"></i>Create item</button></div>
+      </div>
+
+      <div class="row" role="group" aria-label="Filters">
+        <i data-icon="filter" data-size="16" class="t3"></i>
+        <button class="pill" type="button">Sprint 14 <i data-icon="chevron-down" data-size="14" class="t2"></i></button>
+        <button class="pill" type="button">Type: All <i data-icon="chevron-down" data-size="14" class="t2"></i></button>
+        <button class="pill" type="button">Feature: All <i data-icon="chevron-down" data-size="14" class="t2"></i></button>
+        <button class="pill" type="button">Assignee: All <i data-icon="chevron-down" data-size="14" class="t2"></i></button>
+      </div>
+
+      <div class="board">
+        <section class="board-col" aria-labelledby="c-backlog">
+          <h2 id="c-backlog">Backlog <span class="caption t3">3</span></h2>
+          <article class="item-card"><div class="item-card__meta"><span class="mono-sm t2">KEY-21</span><span class="caption t3">Story</span></div><h3 class="ui-medium">Role-based home widgets</h3><div class="item-card__evidence"><span class="mono-sm">No PR yet</span></div></article>
+          <article class="item-card"><div class="item-card__meta"><span class="mono-sm t2">KEY-22</span><span class="caption t3">Bug · S3</span></div><h3 class="ui-medium">Timeline filter resets on reload</h3><div class="item-card__evidence"><span class="mono-sm">No PR yet</span></div></article>
+          <article class="item-card"><div class="item-card__meta"><span class="mono-sm t2">KEY-23</span><span class="caption t3">Task</span></div><h3 class="ui-medium">Seed demo workspace</h3><div class="item-card__evidence"><span class="mono-sm">No PR yet</span></div></article>
+        </section>
+
+        <section class="board-col" aria-labelledby="c-progress">
+          <h2 id="c-progress"><span class="dot" aria-hidden="true"></span>In progress <span class="caption t3">3</span></h2>
+          <article class="item-card"><div class="item-card__meta"><span class="mono-sm t2">KEY-14</span><span class="caption t3">Story</span></div><h3 class="ui-medium">Upload JUnit via API</h3><div class="item-card__evidence"><i data-icon="stone" data-size="16"></i><span class="mono-sm">PR #218</span><span class="chip" data-status="failed">Failed</span></div></article>
+          <article class="item-card"><div class="item-card__meta"><span class="mono-sm t2">KEY-17</span><span class="caption t3">Task</span></div><h3 class="ui-medium">Polling reconciliation job</h3><div class="item-card__evidence"><i data-icon="stone" data-size="16"></i><span class="mono-sm">PR #219</span><span class="chip" data-status="verified">Verified</span></div></article>
+          <article class="item-card"><div class="item-card__meta"><span class="mono-sm t2">KEY-19</span><span class="caption t3">Bug · S2</span></div><h3 class="ui-medium">Duplicate event on webhook retry</h3><div class="item-card__evidence"><i data-icon="stone" data-size="16"></i><span class="mono-sm">PR #220</span><span class="chip" data-status="verified">Verified</span></div></article>
+        </section>
+
+        <section class="board-col" aria-labelledby="c-review">
+          <h2 id="c-review">Review <span class="caption t3">2</span></h2>
+          <article class="item-card"><div class="item-card__meta"><span class="mono-sm t2">KEY-5</span><span class="caption t3">Feature</span></div><h3 class="ui-medium"><a href="p10-feature-profile.html" style="color:inherit">Sign in with GitHub</a></h3><div class="item-card__evidence"><i data-icon="stone" data-size="16"></i><span class="mono-sm">PR #212</span><span class="chip" data-status="verified">Verified</span></div></article>
+          <article class="item-card"><div class="item-card__meta"><span class="mono-sm t2">KEY-9</span><span class="caption t3">Story</span></div><h3 class="ui-medium">Export audit log</h3><div class="item-card__evidence"><i data-icon="stone" data-size="16"></i><span class="mono-sm">PR #216</span><span class="chip" data-status="verified">Verified</span></div></article>
+        </section>
+
+        <section class="board-col" aria-labelledby="c-done">
+          <h2 id="c-done">Done <span class="caption t3">2</span></h2>
+          <article class="item-card"><div class="item-card__meta"><span class="mono-sm t2">KEY-3</span><span class="caption t3">Story</span></div><h3 class="ui-medium">Create workspace</h3><div class="item-card__evidence"><i data-icon="stone" data-size="16"></i><span class="mono-sm">PR #201</span><span class="chip" data-status="verified">Verified</span></div></article>
+          <article class="item-card"><div class="item-card__meta"><span class="mono-sm t2">KEY-4</span><span class="caption t3">Story</span></div><h3 class="ui-medium">Invite members by link</h3><div class="item-card__evidence"><i data-icon="stone" data-size="16"></i><span class="mono-sm">PR #205</span><span class="chip" data-status="verified">Verified</span></div></article>
+        </section>
+      </div>
+      <p class="caption t3">Lifecycle: backlog → in_progress → review → done. Invalid moves are rejected with a reason; every move offers Undo for 5 seconds.</p>
+    </main>
+  </div>
+  <nav id="tabbar"></nav>
+</div>
+</body>
+</html>

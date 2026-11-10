@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AC traceability — Strata prototype</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@500;600&family=IBM+Plex+Mono&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="quality" data-role="QA">
+<script src="app.js"></script>
+<div class="app">
+  <header id="topbar"></header>
+  <div id="notice"></div>
+  <div class="shell">
+    <nav id="sidebar"></nav>
+    <main class="content">
+      <div class="page-head">
+        <div class="stack">
+          <h1 class="display">AC traceability</h1>
+          <p class="ui t2">Project KEY · 50 acceptance criteria · latest snapshot #43 (main · a1f9c2e)</p>
+        </div>
+        <div class="actions" data-edit>
+          <a class="btn btn--secondary" href="p14-gate-reviews.html">Gate reviews</a>
+          <button class="btn btn--primary" type="button">Confirm stale links</button>
+        </div>
+      </div>
+
+      <div class="tiles">
+        <div class="tile"><span class="caption t3">AC coverage</span><span class="h2">82%</span><span class="caption t2">41 of 50 have a mapped test</span></div>
+        <div class="tile"><span class="caption t3">Verified</span><span class="h2">39</span><span class="chip" data-status="verified">Verified</span></div>
+        <div class="tile"><span class="caption t3">Failing</span><span class="h2">2</span><span class="chip" data-status="failed">Failed</span></div>
+        <div class="tile"><span class="caption t3">Needs confirmation</span><span class="h2">1</span><span class="chip" data-status="needs-confirmation">Needs confirmation</span></div>
+        <div class="tile"><span class="caption t3">Uncovered</span><span class="h2">9</span><span class="chip" data-status="uncovered">Uncovered</span></div>
+      </div>
+
+      <div class="segmented" role="group" aria-label="Filter criteria">
+        <button type="button" aria-pressed="true">All 50</button>
+        <button type="button" aria-pressed="false">Uncovered 9</button>
+        <button type="button" aria-pressed="false">Needs confirmation 1</button>
+        <button type="button" aria-pressed="false">Failing 2</button>
+      </div>
+
+      <section class="card" aria-label="Traceability matrix" style="padding-top:12px;padding-bottom:12px">
+        <div class="table-wrap">
+          <table class="table">
+            <caption class="sr-only">Each acceptance criterion with its mapped test, the result on the latest snapshot, the link state and the evidence snapshot</caption>
+            <thead><tr><th scope="col">AC</th><th scope="col">Criterion</th><th scope="col">Mapped test</th><th scope="col">Result (latest snapshot)</th><th scope="col">Link</th><th scope="col">Evidence</th></tr></thead>
+            <tbody>
+              <tr><td class="mono-sm t2">KEY-5/AC-1</td><td>Successful sign-in creates a session</td><td class="mono-sm">LoginTest.success</td><td><span class="chip" data-status="verified">Verified</span></td><td class="caption t2">active</td><td><a class="mono-sm" href="#">#43</a></td></tr>
+              <tr><td class="mono-sm t2">KEY-5/AC-2</td><td>Locked accounts are rejected</td><td class="mono-sm">LoginTest.lockedAccount</td><td><span class="chip" data-status="verified">Verified</span></td><td class="caption t2">active</td><td><a class="mono-sm" href="#">#43</a></td></tr>
+              <tr><td class="mono-sm t2">KEY-5/AC-3</td><td>Session expires after 8 hours</td><td class="mono-sm">SessionTest.expiry</td><td><span class="chip" data-status="needs-confirmation">Needs confirmation</span></td><td class="caption t-ochre">stale</td><td><a class="mono-sm" href="#">#41</a></td></tr>
+              <tr><td class="mono-sm t2">KEY-14/AC-1</td><td>Valid JUnit upload creates a snapshot</td><td class="mono-sm">JunitUploadTest.valid</td><td><span class="chip" data-status="failed">Failed</span></td><td class="caption t2">active</td><td><a class="mono-sm" href="#">#43</a></td></tr>
+              <tr><td class="mono-sm t2">KEY-14/AC-2</td><td>Malformed XML returns 422</td><td class="mono-sm">JunitUploadTest.malformed</td><td><span class="chip" data-status="verified">Verified</span></td><td class="caption t2">active</td><td><a class="mono-sm" href="#">#43</a></td></tr>
+              <tr><td class="mono-sm t2">KEY-14/AC-3</td><td>Files over 20 MB return 413</td><td class="mono-sm t3">—</td><td><span class="chip" data-status="uncovered">Uncovered</span></td><td class="caption t3">—</td><td class="mono-sm t3">—</td></tr>
+              <tr><td class="mono-sm t2">KEY-9/AC-1</td><td>Audit log exports as CSV</td><td class="mono-sm">AuditExportTest.csv</td><td><span class="chip" data-status="verified">Verified</span></td><td class="caption t2">active</td><td><a class="mono-sm" href="#">#43</a></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+      <p class="caption t3">Tests map to AC by a tag in the test name (AC:KEY-5/AC-3) or by a manual link. Editing an AC marks its links stale until QA confirms (BR14). Evidence links open the immutable snapshot.</p>
+    </main>
+  </div>
+  <nav id="tabbar"></nav>
+</div>
+</body>
+</html>

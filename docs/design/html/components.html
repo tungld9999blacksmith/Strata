@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Components — Strata prototype</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@500;600&family=IBM+Plex+Mono&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="" data-role="QA">
+<script src="app.js"></script>
+<div class="app">
+  <header id="topbar"></header>
+  <main class="doc">
+    <div class="stack">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Prototype</a> › Components</nav>
+      <h1 class="display">Components and tokens</h1>
+      <p class="body t2">Values from <a href="../Strata_UI_UX_Guidelines.md">Strata_UI_UX_Guidelines.md</a>. Use the theme switch in the top bar to check light and dark values.</p>
+    </div>
+
+    <section aria-labelledby="h-neutral">
+      <h2 class="h2" id="h-neutral">Neutrals</h2>
+      <div class="grid-auto">
+        <div class="swatch"><div style="background:var(--bg)"></div><div><span class="ui-strong">bg</span><span class="mono-sm t2">#F9F9F7 · dark #0B0B0B</span></div></div>
+        <div class="swatch"><div style="background:var(--surface)"></div><div><span class="ui-strong">surface</span><span class="mono-sm t2">#FFFFFF · dark #1A1A19</span></div></div>
+        <div class="swatch"><div style="background:var(--surface-sunken)"></div><div><span class="ui-strong">surface-sunken</span><span class="mono-sm t2">#F3F3F0 · dark #151515</span></div></div>
+        <div class="swatch"><div style="background:var(--border)"></div><div><span class="ui-strong">border</span><span class="mono-sm t2">#D2D1C7 · dark #383835</span></div></div>
+        <div class="swatch"><div style="background:var(--text)"></div><div><span class="ui-strong">text</span><span class="mono-sm t2">#0B0B0B · dark #F0EFEC</span></div></div>
+        <div class="swatch"><div style="background:var(--text-2)"></div><div><span class="ui-strong">text-2</span><span class="mono-sm t2">#52514E · dark #A5A49A</span></div></div>
+        <div class="swatch"><div style="background:var(--text-3)"></div><div><span class="ui-strong">text-3 · control borders</span><span class="mono-sm t2">#6F6D67 · dark #8A8880</span></div></div>
+      </div>
+    </section>
+
+    <section aria-labelledby="h-layers">
+      <h2 class="h2" id="h-layers">Geological layers</h2>
+      <div class="grid-auto">
+        <div class="swatch"><div style="background:var(--bedrock)"></div><div><span class="ui-strong">bedrock · immutable evidence</span><span class="mono-sm t2">#3E444B · dark #B4B3A8</span></div></div>
+        <div class="swatch"><div style="background:var(--sand)"></div><div><span class="ui-strong">sand · reading surfaces</span><span class="mono-sm t2">#F5F1E8 · dark #2C2C2A</span></div></div>
+        <div class="swatch"><div style="background:var(--umber)"></div><div><span class="ui-strong">umber · work in progress</span><span class="mono-sm t2">#7A4E2D · dark #C08A5B</span></div></div>
+        <div class="swatch"><div style="background:var(--terracotta)"></div><div><span class="ui-strong">terracotta · gates, primary actions</span><span class="mono-sm t2">#A3482A · dark #D97757</span></div></div>
+        <div class="swatch"><div style="background:var(--ochre)"></div><div><span class="ui-strong">ochre · waiting or stale</span><span class="mono-sm t2">#F0AC54 · text #8F5B12</span></div></div>
+        <div class="swatch"><div style="background:var(--mineral)"></div><div><span class="ui-strong">mineral · verified</span><span class="mono-sm t2">#3F7A67 · dark #8FBFAE</span></div></div>
+        <div class="swatch"><div style="background:var(--fail)"></div><div><span class="ui-strong">fail · errors, blocked</span><span class="mono-sm t2">#B23A2E · dark #E07A6E</span></div></div>
+        <div class="swatch"><div style="background:var(--plum)"></div><div><span class="ui-strong">plum · decisions, traceability</span><span class="mono-sm t2">#6B66A8 · dark #A7A2D6</span></div></div>
+      </div>
+    </section>
+
+    <section aria-labelledby="h-type">
+      <h2 class="h2" id="h-type">Typography</h2>
+      <div class="card">
+        <p class="display">Display · EB Garamond 32/1.2</p>
+        <p class="h2">Heading H2 · EB Garamond 24/1.25</p>
+        <p class="h3">Heading H3 · EB Garamond 20/1.3</p>
+        <p class="body">Body · IBM Plex Sans 16/1.5 — Every verified status links to its snapshot.</p>
+        <p class="ui">UI · IBM Plex Sans 14/1.4 &nbsp;<span class="ui-medium">Medium</span> &nbsp;<span class="ui-strong">Strong</span></p>
+        <p class="caption t2">Caption · IBM Plex Sans 12/1.4</p>
+        <p class="mono">Mono · IBM Plex Mono 14 — KEY-12 · a1f9c2e · 118 pass</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="h-status">
+      <h2 class="h2" id="h-status">Status chips</h2>
+      <p class="ui t2">Every status is color + icon + text label (guidelines 2.4).</p>
+      <div class="row" style="gap:12px">
+        <span class="chip" data-status="verified">Verified</span>
+        <span class="chip" data-status="needs-review">Needs review</span>
+        <span class="chip" data-status="needs-confirmation">Needs confirmation</span>
+        <span class="chip" data-status="failed">Failed</span>
+        <span class="chip" data-status="uncovered">Uncovered</span>
+        <span class="chip" data-status="immutable">Immutable</span>
+        <span class="chip" data-status="decision">Decision</span>
+      </div>
+    </section>
+
+    <section aria-labelledby="h-buttons">
+      <h2 class="h2" id="h-buttons">Buttons</h2>
+      <p class="ui t2">One primary button per screen. Danger always asks for confirmation.</p>
+      <div class="row" style="gap:12px">
+        <button class="btn btn--primary" type="button">Approve gate</button>
+        <button class="btn btn--secondary" type="button">Request changes</button>
+        <button class="btn btn--danger" type="button">Delete item</button>
+      </div>
+    </section>
+
+    <section aria-labelledby="h-cards">
+      <h2 class="h2" id="h-cards">Item card and navigation</h2>
+      <div class="row row--top" style="gap:24px">
+        <article class="item-card" style="width:256px"><div class="item-card__meta"><span class="mono-sm t2">KEY-12</span><span class="caption t3">Story</span></div><h3 class="ui-medium">Sign in with GitHub OIDC</h3><div class="item-card__evidence"><i data-icon="stone" data-size="16"></i><span class="mono-sm">PR #212</span><span class="chip" data-status="verified">Verified</span></div></article>
+        <nav class="stack" style="width:208px;gap:4px" aria-label="Navigation item states">
+          <a class="nav-item" href="#"><i data-icon="home"></i>Default</a>
+          <a class="nav-item" href="#" aria-current="page"><i data-icon="layers"></i>Active</a>
+        </nav>
+      </div>
+    </section>
+
+    <section aria-labelledby="h-icons">
+      <h2 class="h2" id="h-icons">Icons</h2>
+      <p class="ui t2">Stone = raw source data (commit, PR, CI run). Crystal = normalized evidence (snapshot, test result, gate_run). Gem = ideas only — never status, score or reward (guidelines 5.1).</p>
+      <div class="icon-grid" id="icon-grid"></div>
+    </section>
+  </main>
+</div>
+<script>
+  document.getElementById('icon-grid').innerHTML = window.StrataIcons.map(function (n) {
+    return '<figure><svg class="icon" aria-hidden="true"><use href="#i-' + n + '"/></svg><figcaption class="mono-sm t2">' + n + '</figcaption></figure>';
+  }).join('');
+</script>
+</body>
+</html>

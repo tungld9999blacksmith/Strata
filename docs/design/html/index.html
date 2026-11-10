@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Strata UI prototype</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@500;600&family=IBM+Plex+Mono&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="" data-role="QA">
+<script src="app.js"></script>
+<div class="app">
+  <header id="topbar"></header>
+  <main class="doc">
+    <div class="stack">
+      <h1 class="display">Strata UI prototype</h1>
+      <p class="body t2">HTML version of the screens designed in the <a href="https://www.figma.com/design/C7cT7HCgPXUpKqZZC5yYPC/Strata">Strata Figma file</a>, built with the tokens in <a href="../Strata_UI_UX_Guidelines.md">Strata_UI_UX_Guidelines.md</a>. Sample data for project <span class="mono">KEY</span>; role shown: QA. Pages are responsive: below 768 px they switch to the read-only mobile layout.</p>
+      <p class="ui t2"><a href="components.html">Components and tokens</a> · <a href="../Strata_UI_Prototype.md">Screen notes</a></p>
+    </div>
+
+    <section aria-labelledby="h-desktop">
+      <h2 class="h2" id="h-desktop">Desktop screens</h2>
+      <div class="grid-auto">
+        <a class="screen-card" href="p02-home.html"><img src="../prototype/p02-home-qa.png" alt="P02 Home for the QA role" loading="lazy"><span class="ui-strong">P02 · Role-based Home</span><span class="caption t2">Gates waiting for review first, recent activity, evidence health</span></a>
+        <a class="screen-card" href="p10-feature-profile.html"><img src="../prototype/p10-feature-profile.png" alt="P10 Feature profile for KEY-5" loading="lazy"><span class="ui-strong">P10 · Feature profile</span><span class="caption t2">AC with evidence, explainable gate, PR/CI metadata, decisions</span></a>
+        <a class="screen-card" href="p06-board.html"><img src="../prototype/p06-board.png" alt="P06 Board for Sprint 14" loading="lazy"><span class="ui-strong">P06 · Board</span><span class="caption t2">Fixed lifecycle columns with item cards</span></a>
+        <a class="screen-card" href="p12-ac-traceability.html"><img src="../prototype/p12-ac-traceability.png" alt="P12 AC traceability matrix" loading="lazy"><span class="ui-strong">P12 · AC traceability</span><span class="caption t2">Coverage tiles and the AC × test × result matrix</span></a>
+        <a class="screen-card" href="p14-gate-reviews.html"><img src="../prototype/p14-gate-reviews.png" alt="P14 Gate review queue" loading="lazy"><span class="ui-strong">P14 · Gate reviews</span><span class="caption t2">Review queue with rule version and immutable snapshot</span></a>
+      </div>
+    </section>
+
+    <section aria-labelledby="h-mobile">
+      <h2 class="h2" id="h-mobile">Mobile (read-only, 375 px)</h2>
+      <p class="ui t2">Live previews of the same pages at phone width: editing actions are hidden and a notice points to the desktop app.</p>
+      <div class="frames">
+        <iframe src="p02-home.html" title="Home at 375 px, read-only" loading="lazy"></iframe>
+        <iframe src="p10-feature-profile.html" title="Feature profile at 375 px, read-only" loading="lazy"></iframe>
+      </div>
+    </section>
+  </main>
+</div>
+</body>
+</html>

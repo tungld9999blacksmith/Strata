@@ -691,7 +691,7 @@ Canonical source: [Strata_UI_UX_Guidelines.md](docs/design/Strata_UI_UX_Guidelin
 
 ### 4.9. Current UI prototype
 
-The screens below are exported from the Figma file **[Strata](https://www.figma.com/design/C7cT7HCgPXUpKqZZC5yYPC/Strata)** and show what the main MVP screens look like with the [UI/UX guidelines](docs/design/Strata_UI_UX_Guidelines.md). Sample data uses project `KEY`; desktop screens are shown for the **QA** role. Notes for each screen are in [Strata_UI_Prototype.md](docs/design/Strata_UI_Prototype.md).
+The screens below are exported from the Figma file **[Strata](https://www.figma.com/design/C7cT7HCgPXUpKqZZC5yYPC/Strata)** and show what the main MVP screens look like with the [UI/UX guidelines](docs/design/Strata_UI_UX_Guidelines.md). Sample data uses project `KEY`; desktop screens are shown for the **QA** role. Notes for each screen are in [Strata_UI_Prototype.md](docs/design/Strata_UI_Prototype.md). An HTML version of every screen (responsive, light and dark) is in [docs/design/html/](docs/design/html/index.html).
 
 | Screen | What it shows |
 |---|---|

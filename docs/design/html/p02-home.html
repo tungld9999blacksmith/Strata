@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home — Strata prototype</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@500;600&family=IBM+Plex+Mono&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="home" data-role="QA">
+<script src="app.js"></script>
+<div class="app">
+  <header id="topbar"></header>
+  <div id="notice"></div>
+  <div class="shell">
+    <nav id="sidebar"></nav>
+    <main class="content">
+      <div class="page-head">
+        <div class="stack">
+          <h1 class="display">Home</h1>
+          <p class="ui t2">Role: QA · Project KEY · Sprint 14 (Nov 3 – Nov 14)</p>
+        </div>
+        <div class="actions" data-edit><a class="btn btn--primary" href="p14-gate-reviews.html">Review next gate</a></div>
+      </div>
+
+      <div class="cols">
+        <div class="col">
+          <section class="card" aria-labelledby="h-action">
+            <div class="card__head">
+              <h2 class="h3" id="h-action">Needs action now</h2>
+              <span class="caption t3">4 items · gates first</span>
+            </div>
+            <ul class="list">
+              <li><span class="chip" data-status="needs-review">Needs review</span><span class="mono-sm t2">KEY-5</span>
+                <a class="grow stack" href="p10-feature-profile.html" style="gap:0;color:inherit;text-decoration:none"><span class="ui-medium">Sign in with GitHub</span><span class="caption t3">Gate requested 2h ago · rules v3</span></a>
+                <i data-icon="chevron-right" data-size="16" class="t3"></i></li>
+              <li><span class="chip" data-status="needs-review">Needs review</span><span class="mono-sm t2">KEY-9</span>
+                <span class="grow stack" style="gap:0"><span class="ui-medium">Export audit log</span><span class="caption t3">Gate requested 5h ago · rules v3</span></span>
+                <i data-icon="chevron-right" data-size="16" class="t3"></i></li>
+              <li><span class="chip" data-status="needs-confirmation">Needs confirmation</span><span class="mono-sm t2">KEY-5/AC-3</span>
+                <span class="grow stack" style="gap:0"><span class="ui-medium">Session expires after 8 hours</span><span class="caption t3">AC text changed · test link stale</span></span>
+                <i data-icon="chevron-right" data-size="16" class="t3"></i></li>
+              <li><span class="chip" data-status="failed">Failed</span><span class="mono-sm t2">KEY-14</span>
+                <span class="grow stack" style="gap:0"><span class="ui-medium">Upload JUnit via API</span><span class="caption t3">2 failing tests · snapshot #43</span></span>
+                <i data-icon="chevron-right" data-size="16" class="t3"></i></li>
+            </ul>
+          </section>
+
+          <section class="card" aria-labelledby="h-activity">
+            <h2 class="h3" id="h-activity">Recent activity</h2>
+            <ol class="stack" style="list-style:none;margin:0;padding:0;gap:16px">
+              <li class="row row--top" style="flex-wrap:nowrap"><i data-icon="crystal" class="t2"></i><span class="stack" style="gap:0"><span class="ui">Snapshot #43 parsed — 116 pass · 2 fail · 3 skip</span><span class="caption t3">KEY-14 · 20 min ago</span></span></li>
+              <li class="row row--top" style="flex-wrap:nowrap"><i data-icon="stone" class="t2"></i><span class="stack" style="gap:0"><span class="ui">PR #218 opened: “KEY-14 upload endpoint”</span><span class="caption t3">KEY-14 · 1 h ago</span></span></li>
+              <li class="row row--top" style="flex-wrap:nowrap"><i data-icon="flag" class="t-plum"></i><span class="stack" style="gap:0"><span class="ui">Decision recorded: Only OIDC sign-in in the MVP</span><span class="caption t3">KEY-5 · yesterday</span></span></li>
+              <li class="row row--top" style="flex-wrap:nowrap"><i data-icon="stone" class="t2"></i><span class="stack" style="gap:0"><span class="ui">Commit a1f9c2e linked automatically from branch name</span><span class="caption t3">KEY-9 · yesterday</span></span></li>
+            </ol>
+          </section>
+        </div>
+
+        <div class="col">
+          <section class="card" aria-labelledby="h-health">
+            <h2 class="h3" id="h-health">Evidence health</h2>
+            <div class="stack">
+              <span class="caption t3">AC coverage</span>
+              <span class="display">82%</span>
+              <div class="progress" role="progressbar" aria-valuenow="82" aria-valuemin="0" aria-valuemax="100" aria-label="AC coverage"><span style="width:82%"></span></div>
+              <span class="caption t2">41 of 50 acceptance criteria have a passing test in the latest snapshot</span>
+            </div>
+            <div class="stack">
+              <span class="caption t3">Latest snapshot</span>
+              <span class="row"><i data-icon="crystal" class="t2"></i><span class="mono">#43 · main · a1f9c2e</span></span>
+              <span class="ui t2">116 pass · 2 fail · 3 skip</span>
+              <span><span class="chip" data-status="immutable">Immutable</span></span>
+            </div>
+            <div class="stack">
+              <span class="caption t3">GitHub</span>
+              <span class="row"><i data-icon="plug" class="t2"></i><span class="ui">Connected · last webhook 2 min ago</span></span>
+            </div>
+          </section>
+
+          <aside class="card card--sand" aria-label="Idea">
+            <span class="row"><i data-icon="gem" class="t2"></i><span class="ui-strong">Idea</span></span>
+            <p class="ui t2">Put KEY-n in branch names and PR titles so commits link to items automatically.</p>
+          </aside>
+        </div>
+      </div>
+    </main>
+  </div>
+  <nav id="tabbar"></nav>
+</div>
+</body>
+</html>
